@@ -17,18 +17,6 @@ Heart/
 └── README.md
 ```
 
-## Requirements
-
-TODO: language, framework, and version (e.g. Processing, p5.js, Python).
-
-## Running the Project
-
-TODO: how to open and run the sketch in `IMDM290 Assignment2`.
-
-## Controls
-
-TODO: any keyboard or mouse interaction, if applicable.
-
 ## Author
 
 [croissnt](https://github.com/croissnt)
